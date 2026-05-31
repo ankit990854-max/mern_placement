@@ -139,14 +139,14 @@ console.log("a1%b1=" + (a1 % b1));
 
 //Comparison operator(<,>,<=,=>,==,===,!=,!==)
 console.log("--Comparison operator--");
-console.log("a1+b1=" + (a1 < b1));
-console.log("a1-b1=" + (a1 > b1));
-console.log("a1*b1=" + (a1 <= b1));
-console.log("a1/b1=" + (a1 >= b1));
-console.log("a1**b1=" + (a1 == b1));
-console.log("a1%b1=" + (a1 === b1));
-console.log("a1/b1=" + (a1 != b1));
-console.log("a1**b1=" + (a1 !== b1));
+console.log("a1+b1=", (a1 < b1));
+console.log("a1-b1=", (a1 > b1));
+console.log("a1*b1=", (a1 <= b1));
+console.log("a1/b1=", (a1 >= b1));
+console.log("a1**b1=", (a1 == b1));
+console.log("a1%b1=", (a1 === b1));
+console.log("a1!=b1=", (a1 != b1));
+console.log("a1!==b1=", (a1 !== b1));
 
 //Logical operator-> &&,||,!;
 console.log("---Logical operator----");
@@ -168,4 +168,25 @@ console.log("~a3=" + (~a3) + ",b3=" + (~b3));
 let c3 = 5;
 console.log("c3<<2=" + (c3 << 2));
 console.log("c3>>2=" + (c3 >> 2));
+console.log("c3>>>2" + (c3 >>> 2));
+
+//Assignment operator
+console.log("Assignment operator")
+let x = 10;
+console.log(x)
+
+x += 10
+console.log(x);
+
+x -= 10
+console.log(x)
+
+x *= 10;
+console.log(x)
+
+x /= 10;
+console.log(x);
+
+x %= 10;
+console.log(x);
 

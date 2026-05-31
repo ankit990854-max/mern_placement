@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<select name="" id="currentDate"></select>
+<select name="" id="currentMonth"></select>
+<select name="" id="currentYears"></select>
+
+<body>
+
+    <script>
+        //Using while loop
+        //For day
+        var options = `<Option value="DD">DD</Option>`
+        let i = 1;
+        while (i <= 31) {
+            options += `<option value="${i}">${i}</option>`
+            i++;
+
+        }
+        document.getElementById("currentDate").innerHTML = options;
+
+        //for month
+        var option2 = `<Option value="MM">MM</Option>`
+        let j = 1;
+        while (j <= 12) {
+            option2 += `<option value="${j}">${j}</option>`
+            j++;
+        }
+
+        document.getElementById("currentMonth").innerHTML = option2;
+
+        //for years
+        var option3 = `<Option value="YYYY">YYYY</Option>`
+        let cY = new Date();
+        let k = cY.getFullYear();
+        while (k >= 1950) {
+            option3 += `<option value="${k}">${k}</option>`;
+            k--;
+        }
+        document.getElementById("currentYears").innerHTML = option3;
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

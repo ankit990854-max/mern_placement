@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <select name="" id="currentDate"></select>
+    <select name="" id="currentMonth"></select>
+    <select name="" id="currentYears"></select>
+
+    <script>
+        let option1 = `<Option value="DD">DD</Option>`
+        for (let i = 1; i <= 31; i++) {
+            option1 += `<option value="${i}">${i}</option>`
+
+        }
+        document.getElementById("currentDate").innerHTML = option1;
+
+        let option2 = `<Option value="MM">MM</Option>`
+        for (let j = 1; j <= 12; j++) {
+            option2 += `<option value="${j}">${j}</option>`
+
+        }
+        document.getElementById("currentMonth").innerHTML = option2;
+
+
+        let option3 = `<Option value="YYYY">YYYY</Option>`
+        let cY = new Date();
+        for (let k = cY.getFullYear(); k >= 1950; k--) {
+            option3 += `<option value="${k}">${k}</option>`
+
+        }
+        document.getElementById("currentYears").innerHTML = option3;
+
+
+
+    </script>
+
+
+</body>
+
+</html>
